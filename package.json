@@ -1,0 +1,27 @@
+{
+  "name": "tds-bonus-project-aiagentpro",
+  "version": "2.9.0",
+  "description": "Advanced AI Assistant with Multi-Tool Capabilities",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . --port 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saharshjain78/tds-bonus-project-AIAgentPro.git"
+  },
+  "author": "AI Assistant Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Saharshjain78/tds-bonus-project-AIAgentPro/issues"
+  },
+  "homepage": "https://saharshjain78.github.io/tds-bonus-project-AIAgentPro/",
+  "keywords": [
+    "ai",
+    "assistant",
+    "llm",
+    "chatbot",
+    "web-app"
+  ]
+}
